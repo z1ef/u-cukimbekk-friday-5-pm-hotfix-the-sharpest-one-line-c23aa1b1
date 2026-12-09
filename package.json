@@ -1,0 +1,1 @@
+{"description":"Writes the sharpest one-line commit message for a Friday 5 PM production hotfix to /output/entry.txt","name":"friday-5pm-hotfix-commit-message","private":true,"type":"module","version":"1.0.0"}
